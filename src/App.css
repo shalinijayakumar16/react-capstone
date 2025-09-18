@@ -1,0 +1,224 @@
+/* ================================
+  Global Page Styling
+=================================*/
+body {
+  margin: 0;
+  font-family: 'Comic Neue', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f6f4, #7af0da, #6cf1cb, #14f4ce);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+
+  display: flex;               /* ✅ Make body a flexbox */
+  justify-content: center;     /* ✅ Center horizontally */
+  align-items: center;         /* ✅ Center vertically */
+  min-height: 100vh;           /* ✅ Full height viewport */
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Remove this class if not needed */
+/* If you keep it, don’t add padding */
+.min-h-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0; /* ✅ Removed extra padding */
+}
+
+
+/* ================================
+  Main Container
+=================================*/
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 30px 50px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================================
+  Headings
+=================================*/
+h1 {
+  font-size: 30px;
+  text-align: center;
+  color: #153e67; /* Pastel Blue */
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #47a5d3; /* Muted Slate Blue */
+  border-bottom: 2px solid #000000;
+  padding-bottom: 5px;
+}
+
+/* ================================
+  Layout & Spacing
+=================================*/
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 18px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #616161;
+  background: #9ad2f7;
+  padding: 8px 15px;
+  border-radius: 12px;
+}
+
+.mt-4 { margin-top: 1rem; }
+.mt-6 { margin-top: 1.5rem; }
+.ml-2 { margin-left: 0.5rem; }
+.ml-4 { margin-left: 1rem; }
+
+.flex-halves {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+.flex-halves > div {
+  flex: 1;
+}
+
+/* ================================
+  Inputs & Buttons
+=================================*/
+input[type="text"], input[type="number"], select {
+  padding: 10px 14px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input:focus, select:focus {
+  border-color: #77a8d8; /* Pastel Blue */
+  background: #080808;
+  box-shadow: 0 0 0 3px rgba(119, 168, 216, 0.2);
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-main {
+  background: #77a8d8; /* Pastel Blue */
+  color: rgb(17, 17, 17);
+}
+
+.btn-green {
+  background: #a8e6cf; /* Pastel Green */
+  color: #0c0c0c;
+}
+
+/* ================================
+  Game Elements
+=================================*/
+.settings {
+  margin-top: 15px;
+  padding: 15px;
+  background: #d4dee8;
+  border-radius: 12px;
+}
+
+.question-box {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: #ff8b94; /* Pastel Red */
+  margin: 25px 0;
+  background: #fff9f0;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px dashed #ffd3b6; /* Pastel Orange */
+}
+
+/* ================================
+  Feedback Messages
+=================================*/
+.correct {
+  color: #5b9a78; /* Muted Pastel Green */
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.wrong {
+  color: #e57373; /* Muted Pastel Red */
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ================================
+  Summary & High Scores
+=================================*/
+.summary, .highscores {
+  margin-top: 20px;
+  padding: 15px;
+  background: #1c1c1c;
+  border-radius: 12px;
+  font-size: 14px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.summary-item.correct {
+  background: #e0f2f1; /* Light Teal */
+}
+
+.summary-item.wrong {
+  background: #ffedeb; /* Light Pink */
+}
+
+.highscores ol {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.highscores li {
+  padding: 5px 0;
+  color: #4a4a4a;
+}
