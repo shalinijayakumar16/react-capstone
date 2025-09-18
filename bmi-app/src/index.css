@@ -1,0 +1,190 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #242424;
+  background-color: #f9fafb;
+
+  /* dark mode palette override */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #242424;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: inherit;
+  padding: 2rem 1rem;
+}
+
+/* App container styling */
+.bg-gray-100 {
+  background-color: #f9fafb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .bg-gray-100 {
+    background-color: #242424;
+  }
+}
+
+/* General heading style */
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #1e293b;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  h1 {
+    color: #d1d5db;
+  }
+}
+
+/* Button styling */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.4em;
+  font-size: 1.1rem;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: #2563eb; /* blue-600 */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+}
+
+button:hover,
+button:focus-visible {
+  background-color: #1d4ed8; /* blue-700 */
+  border-color: #1e40af;
+  outline: none;
+  box-shadow: 0 4px 14px rgba(29, 78, 216, 0.55);
+}
+
+/* Link style */
+a {
+  font-weight: 500;
+  color: #2563eb;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: #1d4ed8;
+  text-decoration: underline;
+  outline: none;
+}
+
+/* Form container styling */
+.form-container {
+  background-color: white;
+  max-width: 400px;
+  width: 100%;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  .form-container {
+    background-color: #1f2937; /* dark gray */
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* Input and label styles */
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 1.4rem;
+  border: 1.8px solid #cbd5e1; /* blue-gray-300 */
+  border-radius: 8px;
+  font-size: 1rem;
+  outline-offset: 2px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px 2px rgba(37, 99, 235, 0.5);
+  outline: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  input[type="text"],
+  input[type="password"],
+  input[type="number"] {
+    background-color: #374151; /* dark gray */
+    border-color: #4b5563;
+    color: #d1d5db;
+  }
+  input[type="text"]:focus,
+  input[type="password"]:focus,
+  input[type="number"]:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 8px 2px rgba(59, 130, 246, 0.75);
+  }
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.6rem;
+  color: #334155;
+  font-size: 1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  label {
+    color: #e0e7ff;
+  }
+}
+
+/* Utility: Center content vertically & horizontally container */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Messages */
+.error-msg,
+.info-msg {
+  color: #ef4444; /* red-500 */
+  font-weight: 600;
+  margin-bottom: 1.4rem;
+  text-align: center;
+}
+
+.info-msg {
+  color: #2563eb;
+}

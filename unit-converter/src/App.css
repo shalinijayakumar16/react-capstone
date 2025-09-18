@@ -1,0 +1,156 @@
+/* App.css */
+:root {
+  font-family: Arial, system-ui, Helvetica, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #14325c;
+  background: linear-gradient(120deg, #f0f4fd 0%, #e9f7ef 100%);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: inherit;
+}
+
+.App {
+  min-height: 100vh;
+  text-align: center;
+  font-family: inherit;
+  padding-top: 40px;
+}
+
+.converter {
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(82,129,255,0.12), 0 1.5px 8px rgba(0,0,0,0.09);
+  border-radius: 16px;
+  padding: 30px 32px;
+  display: inline-block;
+  min-width: 320px;
+  max-width: 90vw;
+  margin: 20px auto;
+  transition: box-shadow 0.2s;
+}
+
+.converter:hover {
+  box-shadow: 0 8px 32px rgba(82,129,255,0.18), 0 3px 16px rgba(0,0,0,0.14);
+}
+
+.converter h2 {
+  margin-bottom: 16px;
+  color: #5279ff;
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.converter div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.converter input[type="number"],
+.converter select {
+  border: 1.5px solid #d1d9e9;
+  border-radius: 6px;
+  padding: 8px 14px;
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #14325c;
+  background: #f7faff;
+  transition: border-color 0.15s, background 0.15s;
+  width: 140px;
+  outline: none;
+}
+
+.converter input[type="number"]:focus,
+.converter select:focus {
+  border-color: #5279ff;
+  background: #edf3ff;
+  box-shadow: 0 0 0 2px #bce0ff;
+}
+
+.converter input[type="number"] {
+  width: 110px;
+}
+
+.converter span {
+  display: inline-block;
+  font-size: 1.6rem;
+  margin: 0 6px;
+  color: #5279ff;
+}
+
+.converter button {
+  background: linear-gradient(100deg, #5279ff 60%, #83e7f7 100%);
+  border: none;
+  color: #fff;
+  border-radius: 7px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  box-shadow: 0 2px 6px #aed2f7;
+  transition: background 0.16s, box-shadow 0.16s;
+}
+
+.converter button:hover,
+.converter button:focus {
+  background: linear-gradient(100deg, #335de0 70%, #38d0e7 100%);
+  box-shadow: 0 4px 12px #7dbcf7;
+  outline: none;
+}
+
+.converter p {
+  font-size: 1.2rem;
+  color: #14325c;
+  margin-top: 20px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  background: #f7faff;
+  border-radius: 4px;
+  display: inline-block;
+  padding: 8px 14px;
+  box-shadow: 0 1px 3px rgba(82,129,255,0.07);
+}
+
+a {
+  font-weight: 500;
+  color: #5279ff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #335de0;
+  text-decoration: underline;
+}
+
+/* Responsive styles */
+@media (max-width: 480px) {
+  .converter {
+    padding: 16px 10px;
+    min-width: 90vw;
+  }
+  .converter h2 {
+    font-size: 1.2rem;
+  }
+  .converter div {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .converter select,
+  .converter input[type="number"],
+  .converter button {
+    width: 100%;
+    min-width: unset;
+  }
+}

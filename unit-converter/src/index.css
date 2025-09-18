@@ -1,0 +1,120 @@
+:root {
+  font-family: Arial, system-ui, Avenir, Helvetica, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Light blue gradient background */
+  background: linear-gradient(120deg, hsl(220, 10%, 94%) 0%, #e9f7ef 100%);
+  color: #14325c;
+  color-scheme: light dark;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #5279ff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #335de0;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  align-items: center;
+  background: inherit;
+}
+
+h1, h2 {
+  font-size: 2.6em;
+  line-height: 1.1;
+  color: #5279ff;
+  font-weight: 700;
+}
+
+button {
+  border-radius: 7px;
+  border: none;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  background: linear-gradient(100deg, #5279ff 60%, #83e7f7 100%);
+  color: #168ae3;
+  cursor: pointer;
+  box-shadow: 0 2px 6px 0 #aed2f7;
+  transition: background 0.16s, box-shadow 0.16s, border-color 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(100deg, #335de0 70%, #38d0e7 100%);
+  box-shadow: 0 4px 12px 0 #7dbcf7;
+  border-color: #5279ff;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Inputs and selects global styling */
+input[type="number"],
+select {
+  border: 1.5px solid #101010;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 1rem;
+  background: #252526;
+  transition: border-color 0.15s;
+  width: 140px;
+  outline: none;
+  margin: 10px 5px;
+}
+
+input[type="number"]:focus,
+select:focus {
+  border-color: #5279ff;
+  background: #171818;
+}
+
+/* Card-like div styling for central containers */
+.card, .main-container {
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(82,129,255,0.12), 0 1.5px 8px rgba(0,0,0,0.09);
+  border-radius: 16px;
+  padding: 30px 32px;
+  min-width: 320px;
+  max-width: 90vw;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover, .main-container:hover {
+  box-shadow: 0 8px 32px rgba(82,129,255,0.18), 0 3px 16px rgba(0,0,0,0.14);
+}
+
+@media (max-width: 480px) {
+  .card, .main-container {
+    padding: 16px 10px;
+    min-width: 90vw;
+  }
+  h1, h2 {
+    font-size: 1.2rem;
+  }
+  input[type="number"], select, button {
+    width: 100%;
+    min-width: unset;
+  }
+}
